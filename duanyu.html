@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPTAFFY · 创作提案</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f4efe6;--gold:#dfa964;--mute:#bdb4a5;--red:#e05a3a;--line:#f4ece038;--ser:"Songti SC","Noto Serif SC",SimSun,serif}
+body{margin:0;background:radial-gradient(ellipse at 66% 12%,#231916,transparent 65%),#0e0d0c;color:var(--ink);min-height:100vh;font:15px/1.75 "Microsoft YaHei","PingFang SC",sans-serif}
+a{color:var(--gold);text-decoration:none}a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+header{background:#0b0a09;border-bottom:1px solid #392e26;border-top:2px solid var(--red);position:sticky;top:0;z-index:5}
+.head,main{margin:auto;width:min(85%,1220px)}
+.head,.row,header nav,header nav a,.line,.next{display:flex;align-items:center}
+.head{min-height:68px;justify-content:space-between;gap:14px}
+.brand{font:bold 20px Georgia;letter-spacing:.03em;gap:9px;color:inherit;white-space:nowrap}
+.brand:before{content:"";height:10px;width:10px;background:var(--red);border-radius:100%}
+.brand i{height:20px;border-left:1px solid #494a4b;margin:0 8px}
+.brand span{font:14px "Microsoft YaHei",sans-serif;color:var(--mute)}
+header nav{gap:clamp(12px,1.8vw,34px);align-self:stretch}
+header nav a{color:var(--mute);gap:8px;height:100%;border-bottom:2px solid transparent;white-space:nowrap}
+header nav a.on,header nav a:hover{border-color:var(--red);color:var(--ink)}
+header nav a small{font:13px Consolas,monospace;color:var(--gold)}
+.state{color:var(--gold);font-size:13px;white-space:nowrap}
+main{padding:40px 0 64px}
+.proposal{overflow-wrap:anywhere;scroll-margin-top:150px}
+.proposal h1,.proposal h2,.proposal p{margin:0}
+.proposal h1{font:600 clamp(25px,4vw,48px)/1.45 var(--ser);margin:14px 0 32px}
+.proposal h2{font:600 clamp(22px,2vw,28px)/1.5 var(--ser);margin:10px 0 18px}
+.proposal p{margin:10px 0;color:var(--mute)}
+.proposal .gold,.eyebrow{color:var(--gold)}
+.eyebrow{letter-spacing:.09em;font-size:14px}
+.grid{display:grid;gap:12px 32px;margin:17px 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{border-top:1px solid var(--line);padding:22px 0 14px}
+.card h2{font-size:clamp(19px,1.7vw,23px);margin-bottom:10px}
+.line{gap:10px;margin-top:14px;font-size:14px}
+.card svg,.pair svg,.proposal img{display:block;width:100%;height:auto;margin-bottom:16px}
+.next{border-top:1px solid var(--line);justify-content:space-between;padding:20px 0;gap:16px}
+.palette{display:grid;grid-template-columns:repeat(auto-fit,minmax(60px,1fr));margin:28px 0;gap:6px}
+.palette small{display:block;color:var(--mute);font:12px Consolas,monospace}
+.source{display:inline-block;margin:0 20px 18px 0}
+@media(max-width:1280px){.head,main{width:92%}header nav{gap:16px}header nav small{display:none}}
+@media(max-width:1030px){.brand span,.brand i{display:none}.grid{gap:10px 22px}}
+@media(max-width:880px){
+  .head{display:grid;grid-template-columns:auto 1fr;gap:5px;padding-top:12px}
+  .brand{font-size:17px}.brand span,.brand i{display:block}.state{grid-row:1;grid-column:2;justify-self:end}
+  header nav{grid-column:1/-1;justify-content:space-between;gap:0}
+  header nav a{font-size:14px;justify-content:center;min-height:44px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+  main{padding:20px 0 44px}header nav{display:grid;grid-template-columns:repeat(3,1fr)}
+  .grid{grid-template-columns:1fr;gap:0}.grid.pair{gap:10px}.card{padding:17px 0 12px}
+  .brand{font-size:16px;gap:6px}.state{font-size:12px}.eyebrow{font-size:13px}.next{font-size:14px}
+  .palette{gap:4px;grid-template-columns:repeat(auto-fit,minmax(54px,1fr))}.palette small{font-size:11px}
+}
+@media(max-width:360px){.brand i,.brand span{display:none}}
+@media(max-height:460px){header{position:static}}
+@media print{header,.next{display:none}section.proposal[hidden]{display:block;break-before:page}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="head">
+<div class="brand row">IPTAFFY<i></i><span>创作提案</span></div>
+<nav aria-label="创作流程"><a href="#p1"><small>01</small>选题策划</a><a href="#p2"><small>02</small>编剧</a><a href="#p3"><small>03</small>美术概念</a><a href="#p4"><small>04</small>音乐音效</a><a href="#p5"><small>05</small>导演构思</a><a href="#p6"><small>06</small>分镜故事板</a></nav>
+<div class=state>提案 01 · 待确认</div>
+</div></header>
+<main>
+<!--PORTAL_TOOLS-->
+<section class="proposal" id="p1"><div class="eyebrow">《天龙八部》新修版 · 原著情节改编　 /　抖音 · 横屏 16:9　 /　40 秒</div><h2 class="sub">段誉 · 她走出了那幅画</h2><h1>他记得她的脸。<br>却没听见她在说什么。</h1><div class="grid scenes"><div class="card"><div class="eyebrow">01</div><h2 class="sub">拍给谁看</h2><p>核心 · 看过剧版、没读过新结局的人</p><p>共鸣 · 曾把喜欢的人想得太完美的人</p><p>悬念 · 她明明在眼前，他在看谁？</p></div><div class="card"><div class="eyebrow">02</div><h2 class="sub">戏份预设</h2><div class="line">文戏<b style="width:47.6%;height:8px;background:#f6bc7a"></b>85%</div><div class="line">动作<b style="width:8.4%;height:8px;background:#74bbbd"></b>15%</div><div class="line">打戏<b style="width:0%;height:8px;background:#cc97ac"></b>0%</div></div><div class="card"><div class="eyebrow">03</div><h2 class="sub">创作取舍</h2><p>舍掉身世和武功线。用一张相似的脸，讲清他怎样看错一个人。</p></div></div><div class="card"><div class="eyebrow">情绪强度 · 设计值</div><h2 class="sub">惊疑　→　迷恋　→　错位　→　惊醒　→　释然</h2><svg viewBox="0 0 1000 130" role="img" aria-label="按镜头时长排列的情绪强度"><polyline points="37.5,40 125,72 212.5,56 287.5,44 375,64 462.5,52 550,36 625,17 712.5,73 800,62 912.5,93" stroke="#f6bc7a" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"/></svg></div><div class="next"><span></span><a href="#p2">编剧 →</a></div></section>
+<section class="proposal" id="p2"><div class="eyebrow">编剧 · 人物线</div><h2 class="sub">她走出了那幅画</h2><div class="grid scenes"><div class="card"><div class="eyebrow">人物命题</div><h2 class="sub">如果她与记忆中的那张脸不再相像，段誉还能看见她吗？</h2></div><div class="card"><div class="eyebrow">戏剧冲突</div><h2 class="sub">他想留住初见时的美好。她一开口，讲的却是另一个人。</h2></div><div class="card"><div class="eyebrow">人物弧光</div><h2 class="sub">从凝视不动的侧脸，到听见渐远的脚步，再到目送她离开。</h2></div></div><h2>故事结构</h2><div class="grid scenes"><div class="card"><div class="eyebrow">01 · 错认</div><h2 class="sub">她已经走了，他还在看。</h2></div><div class="card"><div class="eyebrow">02 · 沉迷</div><h2 class="sub">更早以前，他在洞中爱上了一张不会变的脸。</h2></div><div class="card"><div class="eyebrow">03 · 错位</div><h2 class="sub">她说起表哥。他只在意她侧脸的弧度。</h2></div><div class="card"><div class="eyebrow">04 · 破相</div><h2 class="sub">再回玉洞，王语嫣打碎玉像。他下意识去看碎玉。</h2></div><div class="card"><div class="eyebrow">05 · 看见</div><h2 class="sub">这一次，他抬眼看向走远的她。</h2></div></div><p>取新修版中玉像破碎与心魔消解的情节。开头的离场、反复出现的脚步和字幕均为本片改编。</p><a class="source" href="https://ishare.ifeng.com/c/s/7n1fx7OeYjJ" rel="noreferrer">参考资料 1 ↗</a><a class="source" href="https://www.chinawriter.com.cn/n1/2024/0314/c405057-40195897.html" rel="noreferrer">参考资料 2 ↗</a><div class="next"><a href="#p1">← 选题策划</a><a href="#p3">美术概念 →</a></div></section>
+<section class="proposal" id="p3"><div class="eyebrow">美术概念</div><h2 class="sub">玉是冷的，人会走出光里。</h2><div class="palette"><span style="border-top:48px solid #122832;padding-top:8px">深潭<small>#122832</small></span><span style="border-top:48px solid #659c98;padding-top:8px">青玉<small>#659c98</small></span><span style="border-top:48px solid #d4ebe1;padding-top:8px">月白<small>#d4ebe1</small></span><span style="border-top:48px solid #d49b70;padding-top:8px">杏绸<small>#d49b70</small></span><span style="border-top:48px solid #efcf9d;padding-top:8px">烟金<small>#efcf9d</small></span></div><h2>参考作品</h2><div class="grid scenes"><div class="card"><div class="eyebrow">03 版《天龙八部》</div><h2 class="sub">只取大理公子的衣领和身形，结局按新修版。</h2></div><div class="card"><div class="eyebrow">《花样年华》</div><h2 class="sub">借门框分隔两人，让视线总错开半步。</h2></div></div><h2>重点资产</h2><div class="grid scenes"><div class="card"><div class="eyebrow">人物</div><h2 class="sub">段誉</h2><p>月白衣领，目光先于身体转动</p></div><div class="card"><div class="eyebrow">人物</div><h2 class="sub">王语嫣</h2><p>暖色衣摆，走动时打破对称</p></div><div class="card"><div class="eyebrow">场景</div><h2 class="sub">玉洞</h2><p>从洞口到石台只有一道光</p></div><div class="card"><div class="eyebrow">道具</div><h2 class="sub">玉像</h2><p>轮廓与真人重叠，缺少呼吸的起伏</p></div></div><div class="next"><a href="#p2">← 编剧</a><a href="#p4">音乐音效 →</a></div></section>
+<section class="proposal" id="p4"><div class="eyebrow">声音设计</div><h2 class="sub">第一次只听见一声擦响，最后听完她走远的每一步。</h2><p>配乐预案 · 用琵琶的三次拨弦模拟段誉一次次确认那张脸。第三遍停在第二音，让玉裂声代替最后一音。</p><div class="grid scenes"><div class="card"><div class="eyebrow">0s · 鞋底擦石</div><h2 class="sub">先声入画</h2></div><div class="card"><div class="eyebrow">3s · 三音初现</div><h2 class="sub">跟着视线落到玉像</h2></div><div class="card"><div class="eyebrow">13s · 人声渐远</div><h2 class="sub">旋律压过对话</h2></div><div class="card"><div class="eyebrow">20s · 第三遍动机</div><h2 class="sub">拨到第二音就停，等玉裂补上最后一拍</h2></div><div class="card"><div class="eyebrow">24s · 玉裂</div><h2 class="sub">音乐切断，留碎片滚动</h2></div><div class="card"><div class="eyebrow">31s · 脚步再起</div><h2 class="sub">保持无配乐到结束</h2></div></div><div class="next"><a href="#p3">← 美术概念</a><a href="#p5">导演构思 →</a></div></section>
+<section class="proposal" id="p5"><div class="eyebrow">导演构思</div><h2 class="sub">她走出了那幅画</h2><div class="grid scenes"><div class="card"><div class="eyebrow">前三秒 · 01</div><h2 class="sub">暖色衣摆遮住画面，移开时露出段誉停在原处的视线。她走了，他还在看谁？</h2></div><div class="card"><div class="eyebrow">视觉语言 · 02–04</div><h2 class="sub">玉像居中，真人横穿画面。用一模一样的侧脸切到一次眨眼，在小屏上也能看清变化。</h2></div><div class="card"><div class="eyebrow">情绪转折 · 05–06</div><h2 class="sub">她提起表哥，音乐却盖住她的话。让观众先听见这个错位，再看见段誉还在笑。</h2></div><div class="card"><div class="eyebrow">剪辑节奏 · 07–09</div><h2 class="sub">用四秒推近把两张脸叠在一起，两秒硬切到影子，再把五秒留给碎玉滚停。</h2></div><div class="card"><div class="eyebrow">高潮 · 08–10</div><h2 class="sub">砸碎时只看影子。碎玉停稳后，才切回他的眼睛。</h2></div><div class="card"><div class="eyebrow">余韵 · 11</div><h2 class="sub">末镜复用开头的机位。这一次他的视线跟了出去。留七秒，等脚步淡到只剩风。</h2></div></div><div class="eyebrow">首尾对照</div><h2 class="sub">开场与落幅</h2>构图示意　<span style="color:#f6bc7a">● 段誉　</span><span style="color:#74bbbd">● 王语嫣　</span><span style="color:#cc97ac">● 玉像　</span><div class="grid pair"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="24" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 24%</title></circle><circle cx="87" cy="28" r="4" fill="#74bbbd"><title>王语嫣 · 87%</title></circle><circle cx="58" cy="28" r="4" fill="#cc97ac"><title>玉像 · 58%</title></circle></svg><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="24" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 24%</title></circle><circle cx="87" cy="28" r="4" fill="#74bbbd"><title>王语嫣 · 87%</title></circle></svg></div><div class="next"><a href="#p4">← 音乐音效</a><a href="#p6">分镜故事板 →</a></div></section>
+<section class="proposal" id="p6"><div class="eyebrow">分镜待确认 · 确认后进入制作</div><h2 class="sub">她走出了那幅画　 /　11 镜　 /　40 秒</h2>构图示意　<span style="color:#f6bc7a">● 段誉　</span><span style="color:#74bbbd">● 王语嫣　</span><span style="color:#cc97ac">● 玉像　</span><div class="grid scenes"><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="24" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 24%</title></circle><circle cx="87" cy="28" r="4" fill="#74bbbd"><title>王语嫣 · 87%</title></circle><circle cx="58" cy="28" r="4" fill="#cc97ac"><title>玉像 · 58%</title></circle></svg><div class="eyebrow">#01　0–3s　·　错认</div><h2 class="sub">中景 / 固定</h2><p>暖色衣摆从眼前掠过，段誉的目光留在原处。</p><p class="gold">♫ 鞋底一擦，戛然而止</p><p>「她走了。」</p><div class="eyebrow">惊疑 · 强度 75</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="13" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 13%</title></circle><circle cx="50" cy="28" r="4" fill="#cc97ac"><title>玉像 · 50%</title></circle></svg><div class="eyebrow">#02　3–7s　·　沉迷</div><h2 class="sub">远景 / 缓推</h2><p>倒回初见。洞口漏下一束光，照见玉像。</p><p class="gold">♫ 琵琶第一次奏完三音</p><div class="eyebrow">迷恋 · 强度 43</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="51" cy="28" r="4" fill="#cc97ac"><title>玉像 · 51%</title></circle></svg><div class="eyebrow">#03　7–10s　·　沉迷</div><h2 class="sub">特写 / 固定</h2><p>玉像侧脸占满画面，瞳中映着洞口。</p><p class="gold">♫ 尾音延长</p><p>「比她更早，他见过这张脸。」</p><div class="eyebrow">迷恋 · 强度 59</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="51" cy="28" r="4" fill="#74bbbd"><title>王语嫣 · 51%</title></circle></svg><div class="eyebrow">#04　10–13s　·　错位</div><h2 class="sub">近景 / 匹配切</h2><p>同样的侧脸轻轻眨眼，玉像变成了真人。</p><p class="gold">♫ 一声吸气</p><div class="eyebrow">错位 · 强度 71</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="21" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 21%</title></circle><circle cx="72" cy="28" r="4" fill="#74bbbd"><title>王语嫣 · 72%</title></circle></svg><div class="eyebrow">#05　13–17s　·　错位</div><h2 class="sub">双人中景 / 横移</h2><p>她说起表哥，转过头去。他还盯着原先的光斑。</p><p class="gold">♫ 对话被三音盖住</p><p>「她在说她喜欢的人。」</p><div class="eyebrow">错位 · 强度 51</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="37" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 37%</title></circle></svg><div class="eyebrow">#06　17–20s　·　错位</div><h2 class="sub">近景 / 定机</h2><p>段誉微微一笑。她已经走出画框。</p><p class="gold">♫ 最后一个音走调</p><p>「他没听见。」</p><div class="eyebrow">错位 · 强度 63</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="18" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 18%</title></circle><circle cx="62" cy="28" r="4" fill="#74bbbd"><title>王语嫣 · 62%</title></circle><circle cx="54" cy="28" r="4" fill="#cc97ac"><title>玉像 · 54%</title></circle></svg><div class="eyebrow">#07　20–24s　·　破相</div><h2 class="sub">全景 / 推近</h2><p>重返玉洞。王语嫣和玉像短暂重合，忽然侧身。</p><p class="gold">♫ 第三遍只响两音</p><div class="eyebrow">惊醒 · 强度 79</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="31" cy="28" r="4" fill="#74bbbd"><title>王语嫣 · 31%</title></circle><circle cx="76" cy="28" r="4" fill="#cc97ac"><title>玉像 · 76%</title></circle></svg><div class="eyebrow">#08　24–26s　·　破相</div><h2 class="sub">特写 / 硬切</h2><p>她击碎玉像，石壁上的影子断成两截。</p><p class="gold">♫ 玉裂，断乐</p><div class="eyebrow">惊醒 · 强度 98</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="50" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 50%</title></circle></svg><div class="eyebrow">#09　26–31s　·　破相</div><h2 class="sub">俯拍 / 固定</h2><p>碎玉向脚边滚去，段誉的倒影散开。</p><p class="gold">♫ 碎片滚停，半拍寂静</p><div class="eyebrow">惊醒 · 强度 42</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="42" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 42%</title></circle></svg><div class="eyebrow">#10　31–33s　·　看见</div><h2 class="sub">特写 / 切近</h2><p>他听见脚步，眼神从地面抬起。</p><p class="gold">♫ 鞋底再次擦石</p><div class="eyebrow">释然 · 强度 53</div></div><div class="card"><svg viewBox="0 0 100 56" aria-label="构图示意" style="background:#182d34"><path d="M33 0V56M66 0V56M0 19H100M0 37H100" stroke="#ffffff30" stroke-width=".25"/><circle cx="24" cy="28" r="4" fill="#f6bc7a"><title>段誉 · 24%</title></circle><circle cx="87" cy="28" r="4" fill="#74bbbd"><title>王语嫣 · 87%</title></circle></svg><div class="eyebrow">#11　33–40s　·　看见</div><h2 class="sub">中景 / 复用首镜</h2><p>同一个洞口。她走出去，他的目光终于跟了出去。</p><p class="gold">♫ 脚步渐远，洞里只剩风</p><div class="eyebrow">释然 · 强度 22</div></div></div><div class="next"><a href="#p5">← 导演构思</a><a href="#p1">回到选题 ↑</a></div></section>
+</main>
+<script>
+(() => {
+  function show(){
+    const id = /^#p[1-6]$/.test(location.hash) ? location.hash.slice(1) : 'p1';
+    document.querySelectorAll('main section.proposal').forEach(page => page.hidden = page.id !== id);
+    document.querySelectorAll('header nav a').forEach(link => {
+      const active = link.hash === '#' + id;
+      link.classList.toggle('on', active);
+      if (active) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>
+<!--PORTAL_FOOT-->
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPTAFFY · 创作提案</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f4efe6;--gold:#dfa964;--mute:#bdb4a5;--red:#e05a3a;--line:#f4ece038;--ser:"Songti SC","Noto Serif SC",SimSun,serif}
+body{margin:0;background:radial-gradient(ellipse at 66% 12%,#231916,transparent 65%),#0e0d0c;color:var(--ink);min-height:100vh;font:15px/1.75 "Microsoft YaHei","PingFang SC",sans-serif}
+a{color:var(--gold);text-decoration:none}a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+header{background:#0b0a09;border-bottom:1px solid #392e26;border-top:2px solid var(--red);position:sticky;top:0;z-index:5}
+.head,main{margin:auto;width:min(85%,1220px)}
+.head,.row,header nav,header nav a,.line,.next{display:flex;align-items:center}
+.head{min-height:68px;justify-content:space-between;gap:14px}
+.brand{font:bold 20px Georgia;letter-spacing:.03em;gap:9px;color:inherit;white-space:nowrap}
+.brand:before{content:"";height:10px;width:10px;background:var(--red);border-radius:100%}
+.brand i{height:20px;border-left:1px solid #494a4b;margin:0 8px}
+.brand span{font:14px "Microsoft YaHei",sans-serif;color:var(--mute)}
+header nav{gap:clamp(12px,1.8vw,34px);align-self:stretch}
+header nav a{color:var(--mute);gap:8px;height:100%;border-bottom:2px solid transparent;white-space:nowrap}
+header nav a.on,header nav a:hover{border-color:var(--red);color:var(--ink)}
+header nav a small{font:13px Consolas,monospace;color:var(--gold)}
+.state{color:var(--gold);font-size:13px;white-space:nowrap}
+main{padding:40px 0 64px}
+.proposal{overflow-wrap:anywhere;scroll-margin-top:150px}
+.proposal h1,.proposal h2,.proposal p{margin:0}
+.proposal h1{font:600 clamp(25px,4vw,48px)/1.45 var(--ser);margin:14px 0 32px}
+.proposal h2{font:600 clamp(22px,2vw,28px)/1.5 var(--ser);margin:10px 0 18px}
+.proposal p{margin:10px 0;color:var(--mute)}
+.proposal .gold,.eyebrow{color:var(--gold)}
+.eyebrow{letter-spacing:.09em;font-size:14px}
+.grid{display:grid;gap:12px 32px;margin:17px 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{border-top:1px solid var(--line);padding:22px 0 14px}
+.card h2{font-size:clamp(19px,1.7vw,23px);margin-bottom:10px}
+.line{gap:10px;margin-top:14px;font-size:14px}
+.card svg,.pair svg,.proposal img{display:block;width:100%;height:auto;margin-bottom:16px}
+.next{border-top:1px solid var(--line);justify-content:space-between;padding:20px 0;gap:16px}
+.palette{display:grid;grid-template-columns:repeat(auto-fit,minmax(60px,1fr));margin:28px 0;gap:6px}
+.palette small{display:block;color:var(--mute);font:12px Consolas,monospace}
+.source{display:inline-block;margin:0 20px 18px 0}
+@media(max-width:1280px){.head,main{width:92%}header nav{gap:16px}header nav small{display:none}}
+@media(max-width:1030px){.brand span,.brand i{display:none}.grid{gap:10px 22px}}
+@media(max-width:880px){
+  .head{display:grid;grid-template-columns:auto 1fr;gap:5px;padding-top:12px}
+  .brand{font-size:17px}.brand span,.brand i{display:block}.state{grid-row:1;grid-column:2;justify-self:end}
+  header nav{grid-column:1/-1;justify-content:space-between;gap:0}
+  header nav a{font-size:14px;justify-content:center;min-height:44px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+  main{padding:20px 0 44px}header nav{display:grid;grid-template-columns:repeat(3,1fr)}
+  .grid{grid-template-columns:1fr;gap:0}.grid.pair{gap:10px}.card{padding:17px 0 12px}
+  .brand{font-size:16px;gap:6px}.state{font-size:12px}.eyebrow{font-size:13px}.next{font-size:14px}
+  .palette{gap:4px;grid-template-columns:repeat(auto-fit,minmax(54px,1fr))}.palette small{font-size:11px}
+}
+@media(max-width:360px){.brand i,.brand span{display:none}}
+@media(max-height:460px){header{position:static}}
+@media print{header,.next{display:none}section.proposal[hidden]{display:block;break-before:page}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="head">
+<div class="brand row">IPTAFFY<i></i><span>创作提案</span></div>
+<nav></nav>
+<div class=state></div>
+</div></header>
+<main>
+<!--PORTAL_TOOLS-->
+<!--PAGES-->
+</main>
+<script>
+(() => {
+  function show(){
+    const id = /^#p[1-6]$/.test(location.hash) ? location.hash.slice(1) : 'p1';
+    document.querySelectorAll('main section.proposal').forEach(page => page.hidden = page.id !== id);
+    document.querySelectorAll('header nav a').forEach(link => {
+      const active = link.hash === '#' + id;
+      link.classList.toggle('on', active);
+      if (active) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>
+<!--PORTAL_FOOT-->
+</body>
+</html>

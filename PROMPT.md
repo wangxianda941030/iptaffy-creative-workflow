@@ -1,0 +1,1 @@
+按照 IPTAFFY 创作工作流，帮我策划一期《天龙八部》的段誉。请读取 https://github.com/wangxianda941030/iptaffy-creative-workflow 根目录的 AGENTS.md，若 GitHub 无法访问，下载并解压 https://iptaffy.com/workflow.zip 。自主研究，完成选题、编剧、美术、声音和导演构思，再汇总成分镜故事板。运行 build.py 校验，交付可审阅的 HTML、CSV 镜头表和源 JSON。修改时保留旧版，等我确认分镜，本轮不制作视频。
